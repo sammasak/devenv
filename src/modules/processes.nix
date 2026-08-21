@@ -119,7 +119,7 @@ let
             window = lib.mkOption {
               type = types.nullOr types.ints.unsigned;
               default = null;
-              description = "Sliding window in seconds for restart rate limiting. null = lifetime limit.";
+              description = "Rate-limit window in seconds. null = default 10s sliding window.";
             };
           };
         };

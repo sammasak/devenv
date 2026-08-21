@@ -159,7 +159,7 @@ pub struct RestartConfig {
     /// Maximum restart attempts. None = unlimited.
     #[serde(default)]
     pub max: Option<usize>,
-    /// Sliding window in seconds for restart rate limiting. None = lifetime limit.
+    /// Rate-limit window in seconds. None = default 10s sliding window.
     #[serde(default)]
     pub window: Option<u64>,
 }
